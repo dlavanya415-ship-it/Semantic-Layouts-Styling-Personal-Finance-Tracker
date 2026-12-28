@@ -1,0 +1,6 @@
+{
+  "name": "Clearline Ledger",
+  "description": "High-scale personal finance ledger tracking 65,000 transactions with semantic HTML5 layouts, responsive fluid typography, instant filtering, and measured performance budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
